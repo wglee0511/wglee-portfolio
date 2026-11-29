@@ -5025,9 +5025,15 @@
    }
   ],
   "companyInfo": {
-   "summary": "확인 안 됨"
+   "industry": "IT,컨텐츠",
+   "address": "서울 강남구 영동대로 85길 34"
   },
-  "infoSources": [],
+  "infoSources": [
+   {
+    "label": "원티드 공고(업종·주소)",
+    "url": "https://www.wanted.co.kr/wd/283871"
+   }
+  ],
   "rn": true,
   "maybeSame": false,
   "checkedAt": "2026-11-29"
