@@ -2980,7 +2980,7 @@
     "url": "https://www.wanted.co.kr/wd/30767"
    }
   ],
-  "rn": true,
+  "rn": false,
   "maybeSame": false,
   "checkedAt": "2026-11-29"
  },
@@ -3009,7 +3009,7 @@
     "url": "https://www.wanted.co.kr/wd/276525"
    }
   ],
-  "rn": true,
+  "rn": false,
   "maybeSame": false,
   "checkedAt": "2026-11-29"
  },
@@ -3762,6 +3762,97 @@
   "checkedAt": "2026-11-29"
  },
  {
+  "id": "p1f004993",
+  "companyKey": "c806b63ed",
+  "company": "컬리",
+  "position": "핀테크 프론트엔드 개발자 (결제)",
+  "region": "서울 강남구",
+  "career": "",
+  "deadline": "마감일 미표기",
+  "role": "fe",
+  "sources": [
+   {
+    "site": "원티드",
+    "url": "https://www.wanted.co.kr/wd/356194"
+   },
+   {
+    "site": "사람인",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55507936"
+   }
+  ],
+  "companyInfo": {
+   "industry": "판매,유통",
+   "address": "서울 강남구 테헤란로 133"
+  },
+  "infoSources": [
+   {
+    "label": "원티드 공고(업종·주소)",
+    "url": "https://www.wanted.co.kr/wd/356194"
+   }
+  ],
+  "rn": false,
+  "maybeSame": false,
+  "checkedAt": "2026-11-29"
+ },
+ {
+  "id": "p0eef64a5",
+  "companyKey": "cf7688696",
+  "company": "투모로로보틱스",
+  "position": "Web Platform 개발자",
+  "region": "서울 강남구",
+  "career": "",
+  "deadline": "마감일 미표기",
+  "role": "fe",
+  "sources": [
+   {
+    "site": "원티드",
+    "url": "https://www.wanted.co.kr/wd/358839"
+   }
+  ],
+  "companyInfo": {
+   "industry": "전문,과학기술",
+   "address": "서울 강남구 역삼로 114"
+  },
+  "infoSources": [
+   {
+    "label": "원티드 공고(업종·주소)",
+    "url": "https://www.wanted.co.kr/wd/358839"
+   }
+  ],
+  "rn": false,
+  "maybeSame": false,
+  "checkedAt": "2026-11-29"
+ },
+ {
+  "id": "p29bf9377",
+  "companyKey": "c806b63ed",
+  "company": "컬리",
+  "position": "풀필먼트 주니어 프론트엔드 개발자",
+  "region": "서울 강남구",
+  "career": "",
+  "deadline": "마감일 미표기",
+  "role": "fe",
+  "sources": [
+   {
+    "site": "원티드",
+    "url": "https://www.wanted.co.kr/wd/359779"
+   }
+  ],
+  "companyInfo": {
+   "industry": "판매,유통",
+   "address": "서울 강남구 테헤란로 133"
+  },
+  "infoSources": [
+   {
+    "label": "원티드 공고(업종·주소)",
+    "url": "https://www.wanted.co.kr/wd/359779"
+   }
+  ],
+  "rn": false,
+  "maybeSame": false,
+  "checkedAt": "2026-11-29"
+ },
+ {
   "id": "p7a257e1f",
   "companyKey": "ca396541d",
   "company": "벳칭",
@@ -4021,35 +4112,6 @@
    }
   ],
   "rn": true,
-  "maybeSame": false,
-  "checkedAt": "2026-11-29"
- },
- {
-  "id": "pb80603b9",
-  "companyKey": "c44e6be1f",
-  "company": "피에프씨테크놀로지스",
-  "position": "Android Engineer(안드로이드 엔지니어)",
-  "region": "서울 서초구",
-  "career": "경력 3년 이상",
-  "deadline": "마감일 미표기",
-  "role": "android",
-  "sources": [
-   {
-    "site": "원티드",
-    "url": "https://www.wanted.co.kr/wd/395584"
-   }
-  ],
-  "companyInfo": {
-   "industry": "금융",
-   "address": "서울 서초대로50길 35, 3~7층 (서초동, 근정빌딩)"
-  },
-  "infoSources": [
-   {
-    "label": "원티드 공고(업종·주소)",
-    "url": "https://www.wanted.co.kr/wd/395584"
-   }
-  ],
-  "rn": false,
   "maybeSame": false,
   "checkedAt": "2026-11-29"
  },
@@ -4604,29 +4666,6 @@
   "checkedAt": "2026-11-29"
  },
  {
-  "id": "p55177100",
-  "companyKey": "af7c46e43",
-  "company": "(주)티피씨",
-  "position": "[티피씨/LIKEY] 웹 프론트엔드 개발자 (신입·주니어) 채용",
-  "region": "서울 강남구",
-  "career": "신입·경력",
-  "deadline": "~ 11/30(월)",
-  "role": "fe",
-  "sources": [
-   {
-    "site": "사람인",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55177100"
-   }
-  ],
-  "companyInfo": {
-   "summary": "확인 안 됨"
-  },
-  "infoSources": [],
-  "rn": false,
-  "maybeSame": false,
-  "checkedAt": "2026-11-29"
- },
- {
   "id": "p55277162",
   "companyKey": "abce1b907",
   "company": "(주)빅링크에이아이",
@@ -4708,29 +4747,6 @@
    {
     "site": "사람인",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55518866"
-   }
-  ],
-  "companyInfo": {
-   "summary": "확인 안 됨"
-  },
-  "infoSources": [],
-  "rn": false,
-  "maybeSame": false,
-  "checkedAt": "2026-11-29"
- },
- {
-  "id": "p55653603",
-  "companyKey": "27e4d8ad9",
-  "company": "베스트네트워크㈜",
-  "position": "38. 프론트엔드 개발자(Junior) [국내 선도 모빌리티사]",
-  "region": "서울 강남구",
-  "career": "경력 1~5년",
-  "deadline": "~ 12/09(수)",
-  "role": "fe",
-  "sources": [
-   {
-    "site": "사람인",
-    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55653603"
    }
   ],
   "companyInfo": {
@@ -5192,7 +5208,7 @@
   "region": "서울 금천구",
   "career": "경력 3년 이상",
   "deadline": "~ 12/07(월)",
-  "role": "rn",
+  "role": "mobile",
   "sources": [
    {
     "site": "잡코리아",
@@ -5203,7 +5219,7 @@
    "summary": "확인 안 됨"
   },
   "infoSources": [],
-  "rn": true,
+  "rn": false,
   "maybeSame": false,
   "checkedAt": "2026-11-29"
  },
