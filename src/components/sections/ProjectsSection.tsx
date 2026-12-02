@@ -31,7 +31,7 @@ const projects = [
     link: null,
     appStoreLink: null,
     icon: null,
-    screenshots: null,
+    screenshots: ["/projects/cadence-1.png"],
   },
   {
     symbol: "SPOTSTAP",
@@ -57,7 +57,7 @@ const projects = [
     link: null,
     appStoreLink: null,
     icon: null,
-    screenshots: null,
+    screenshots: ["/projects/spot-1.png"],
   },
   {
     symbol: "ZZIKGOGA",
@@ -85,7 +85,126 @@ const projects = [
     appStoreLink: null,
     liveLink: "https://zzikgoga.getcodeforge.dev",
     icon: null,
-    screenshots: null,
+    screenshots: ["/projects/zzikgoga-m.png"],
+  },
+  {
+    symbol: "KUMISHIP",
+    title: "쿠미쉽 (Kumiship) — 인디 메이커 팀 모집·랭킹",
+    period: "2026.10 ~ 진행 중",
+    category: "Web Platform (2인 팀)",
+    sector: "Community / Web",
+    price: "₩ 9,900",
+    change: "+36.8%",
+    up: true,
+    description: "일본·한국 인디 메이커가 팀원을 모집하고 서비스를 등록해 랭킹에 오르는 플랫폼. 사용자 서버·운영자 서버·사용자 웹·운영자 웹 4개 저장소 중 서버 쪽을 주로 맡았습니다(커밋 기준 운영자 서버 93/95건, 사용자 서버 127/178건).",
+    highlights: [
+      "앱 소셜 로그인 보안 — 딥링크를 가로챈 코드만으로는 로그인할 수 없도록 PKCE 방식의 일회용 코드를 쓰고, 코드는 DB에 해시로만 저장, 실패 이유는 알려 주지 않음",
+      "동시 요청 처리 — 모집 마감·탈퇴처럼 같은 데이터를 동시에 바꾸는 곳에 락을 걸고 락 순서를 규칙으로 고정, 주기 작업은 락 충돌일 때만 최대 3번 재시도",
+      "외부 주소 접속 보호 — 사용자가 입력한 주소를 서버가 열어 보는 기능이라 공인 IP인지 확인한 뒤 그 IP로만 연결해 내부망 접근 차단",
+      "업로드 이미지는 형식을 내용으로 판정하고 다시 인코딩해 숨은 데이터 제거",
+      "운영자 서버는 사용자 DB를 읽기만 하고 변경은 사용자 서버의 내부 API로만 수행, 같은 요청을 두 번 보내도 한 번만 처리",
+      "운영자 웹은 배포 전에 테스트용 가짜 데이터가 섞였는지 자동 검사",
+      "Claude Code와 함께 개발했고, 사용자 웹의 후속 기능은 동료가 작성"
+    ],
+    tech: ["Kotlin", "Spring Boot 3.5", "MySQL", "Flyway", "Testcontainers", "Next.js 16", "React 19", "TanStack Query", "Cloudflare"],
+    link: null,
+    appStoreLink: null,
+    liveLink: "https://kumiship.com",
+    icon: null,
+    screenshots: ["/projects/kumiship-m.png"],
+  },
+  {
+    symbol: "ROJIROJI",
+    title: "로지로지 (Rojiroji) — 일본 식당 리뷰 지도",
+    period: "2026.09 ~ 진행 중",
+    category: "Mobile App + Web (2인 팀)",
+    sector: "Local / Mobile",
+    price: "₩ 7,300",
+    change: "+19.6%",
+    up: true,
+    description: "일본 식당을 지도와 카테고리로 찾고 방문 후 리뷰를 남기는 서비스. 앱·웹·서버·운영 콘솔로 이뤄져 있고, 로그인·API 기본 구조·서버 핵심 기능은 동료가 만들었습니다. 커밋 기준 앱 27/105건, 웹 11/187건, 서버 7/142건, 운영 콘솔 3건을 작성했습니다.",
+    highlights: [
+      "지도 점 표시(앱) — 가게가 많으면 점으로 가득 차므로 일부만 보여 주되 가게 ID로 정한 규칙을 써서 다시 불러와도 같은 점이 표시, 이름이 겹치면 순위가 낮은 가게의 이름만 숨김",
+      "앱 업데이트 배포 — 스토어 심사 없이 업데이트할 때 개발용 서버 주소가 섞이는 문제를 스크립트로 차단, Xcode 새 버전에서 빌드가 깨지는 문제를 패치 스크립트로 해결",
+      "없는 가게 주소가 정상(200)으로 응답하던 문제를 서버의 가게 존재 확인 API로 해결해 404 반환, 서버·웹 중 어느 쪽을 먼저 배포해도 안전하게 구성",
+      "한국어·일본어 검색 노출(SEO) — 지역 이름의 일본어 표기를 DB·API·웹·운영 콘솔까지 일관되게 추가, 일본어 이름이 없는 지역의 일본어 페이지는 검색에서 제외 (검색 유입 효과는 측정하지 않음)"
+    ],
+    tech: ["Expo SDK 57", "React Native 0.86", "MapLibre", "EAS", "Next.js 16", "Spring Boot 4.1", "Java 21", "MySQL"],
+    link: null,
+    appStoreLink: null,
+    liveLink: "https://rojijapan.com",
+    icon: null,
+    screenshots: ["/projects/rojiroji-m.png"],
+  },
+  {
+    symbol: "NEWSODDS",
+    title: "NEWS·ODDS — 확률로 읽는 시민 뉴스",
+    period: "2026.06 ~ 2026.10",
+    category: "Web Service (팀 프로젝트)",
+    sector: "Media / Web",
+    price: "₩ 6,700",
+    change: "+14.3%",
+    up: true,
+    description: "\"시민이 쓰고, 함께 검증하고, 확률로 읽는 뉴스\" — 이슈마다 YES·NO로 답하고 맞힌 만큼 순위가 쌓이는 한국·일본 뉴스 서비스. 프론트(React)·서버(Spring Boot)·운영자 콘솔·기사 생성기(Python)로 이뤄진 팀 프로젝트이고, 제 커밋은 프론트 4건·서버 2건으로 작은 부분만 맡았습니다.",
+    highlights: [
+      "프론트는 React 19 + Vite + TanStack Query, 한국어·일본어 문구를 react-i18next로 관리하고 키 누락을 테스트가 검사",
+      "main 푸시 → GitHub Actions → S3 + CloudFront 자동 배포",
+      "광고 슬롯(배너·사각·레일·하단 고정)을 전 화면에 두고 AdSense 슬롯 ID는 빌드 시 비밀값으로 주입, 슬롯이 없으면 자리표시자만 표시",
+      "운영자 콘솔(탭 셸)과 심플 에디토리얼 톤의 디자인 토큰(포인트 색 하나)"
+    ],
+    tech: ["React 19", "Vite", "TanStack Query", "react-i18next", "Spring Boot", "Python", "S3", "CloudFront"],
+    link: null,
+    appStoreLink: null,
+    liveLink: "https://newsodds.kr",
+    icon: null,
+    screenshots: ["/projects/newsodds-m.png"],
+  },
+  {
+    symbol: "PROTOMO",
+    title: "프로토모 (Protomo) — 일본 전문가 매칭 마켓",
+    period: "2026.10",
+    category: "Marketplace (Web + App)",
+    sector: "Marketplace / Japan",
+    price: "₩ 8,900",
+    change: "+31.5%",
+    up: true,
+    description: "일본 시장용 전문가 매칭 서비스(한국의 \"숨고\"와 같은 형태). 고객이 요청서를 올리면 전문가가 견적을 보내고 채팅·결제·리뷰로 이어지는 마켓플레이스입니다. 웹, Expo 앱, Spring Boot 서버, Kotlin 결제 서버, 운영자 웹·서버를 모두 만들었고 커밋 기준 웹 79/79건, 서버 83/87건, 결제 서버 22/23건, 앱 14/14건입니다. 아직 서비스 공개 전이라 화면은 로컬 개발 환경에서 찍었습니다.",
+    highlights: [
+      "앱은 웹을 WebView로 띄우고, User-Agent 끝에 앱 버전 토큰을 붙여 웹이 앱 안인지 알아보고 레이아웃·동작을 분기",
+      "웹 ↔ 앱 브리지 메시지 형식 정의 — 요청 id·응답 대기·시간 초과, 앱이 먼저 보내는 알림, 푸시 토큰 등록·갱신·삭제 흐름",
+      "앱 안에서는 포인트 구매 칸을 숨기고 웹 구매로 안내(앱 스토어 결제 규칙), 3DS 카드 인증은 Stripe.js가 화면 안에서 처리",
+      "결제를 별도 Kotlin 서버로 분리하고 웹이 서버 두 곳을 구분해 호출",
+      "코드 푸시는 EAS Update, runtimeVersion은 fingerprint 정책으로 관리"
+    ],
+    tech: ["Next.js 16", "React", "Expo", "React Native", "Spring Boot", "Java", "Kotlin", "Stripe", "Cloudflare"],
+    link: null,
+    appStoreLink: null,
+    icon: null,
+    screenshots: ["/projects/protomo-m.png"],
+  },
+  {
+    symbol: "OKXBOT",
+    title: "LLM 검증형 암호화폐 선물 자동매매 (OKX)",
+    period: "2026.08 ~ 2026.09",
+    category: "System Engineering",
+    sector: "Fintech / AI",
+    price: "₩ 9,100",
+    change: "+38.2%",
+    up: true,
+    description: "OKX 무기한 선물을 대상으로, 매매 신호는 코드가 만들고 LLM에게는 거부권만 주는 8단계 자동매매 파이프라인. 방향·손절가·목표가·주문 금액은 모두 코드가 정하고 LLM은 \"이 진입이 유효한가\"만 판단합니다.",
+    highlights: [
+      "지표 신호가 없으면 LLM을 부르지 않고, LLM이 다른 방향을 말하거나 확신도가 기준 미만이면 진입 취소",
+      "진입 판단이 실패하면 진입하지 않고, 보유 중 청산 재평가가 실패하면 강제 청산하지 않고 유지",
+      "주문할 때 거래소 브래킷 주문으로 손절·익절을 함께 걸어 거래소가 최후 방어선을 맡도록 구성",
+      "하루 실현손실이 한도에 닿으면 신규 진입을 막는 스위치를 SQLite에 기록하고 날짜가 바뀌면 자동 해제",
+      "Claude·OpenAI·Ollama·로컬 모델 4종을 같은 인터페이스 뒤에 두고 설정 하나로 전환, 응답 형식이 깨지면 \"진입 안 함\"으로 처리",
+      "테스트 464개(30개 파일) — LLM 대신 가짜 응답·예외를 넣어 신호 없음 시 미호출, 방향 불일치 시 취소, 오류 시 미진입을 검증"
+    ],
+    tech: ["Python 3.12", "asyncio", "httpx", "pandas", "SQLite", "Anthropic SDK", "Ollama", "pytest"],
+    link: null,
+    appStoreLink: null,
+    icon: null,
+    screenshots: ["/projects/okx-diagram.png"],
   },
   {
     symbol: "CSLUGG",
@@ -161,6 +280,15 @@ interface Project {
   screenshots: string[] | null;
 }
 
+/** 화면 1~3장을 가운데(main)·좌·우 순서로 배치한다. 3장이면 [1]·[0]·[2] 순서. */
+function phoneOrder(shots: string[]): { src: string; role: 'main' | 'left' | 'right' }[] {
+  const [first, second, third] = shots;
+  if (!first) return [];
+  if (third) return [{ src: second, role: 'left' }, { src: first, role: 'main' }, { src: third, role: 'right' }];
+  if (second) return [{ src: first, role: 'main' }, { src: second, role: 'right' }];
+  return [{ src: first, role: 'main' }];
+}
+
 const ProjectCard = ({ project, idx }: { project: Project; idx: number }) => {
   const [expanded, setExpanded] = useState(false);
 
@@ -224,15 +352,20 @@ const ProjectCard = ({ project, idx }: { project: Project; idx: number }) => {
             )}
 
             <div className="relative flex items-end justify-center gap-3 h-full pt-4 pb-0 z-10">
-              <div className="relative w-[90px] translate-y-4 -rotate-3 shadow-2xl rounded-[12px] overflow-hidden opacity-80 group-hover:opacity-100 group-hover:-rotate-2 group-hover:translate-y-2 transition-all duration-500">
-                <Image src={project.screenshots[1]} alt={`${project.title} 앱 화면 - 플레이 인터페이스`} width={90} height={195} className="w-full h-auto" unoptimized />
-              </div>
-              <div className="relative w-[100px] shadow-[0_20px_50px_rgba(0,208,132,0.2)] rounded-[12px] overflow-hidden group-hover:-translate-y-1 transition-all duration-500 z-10">
-                <Image src={project.screenshots[0]} alt={`${project.title} 앱 홈 화면`} width={100} height={217} className="w-full h-auto" unoptimized priority />
-              </div>
-              <div className="relative w-[90px] translate-y-4 rotate-3 shadow-2xl rounded-[12px] overflow-hidden opacity-80 group-hover:opacity-100 group-hover:rotate-2 group-hover:translate-y-2 transition-all duration-500">
-                <Image src={project.screenshots[2]} alt={`${project.title} 앱 결과 화면`} width={90} height={195} className="w-full h-auto" unoptimized />
-              </div>
+              {phoneOrder(project.screenshots).map(({ src, role }) => (
+                <div
+                  key={`${role}-${src}`}
+                  className={
+                    role === 'main'
+                      ? 'relative w-[100px] shadow-[0_20px_50px_rgba(0,208,132,0.2)] rounded-[12px] overflow-hidden group-hover:-translate-y-1 transition-all duration-500 z-10'
+                      : role === 'left'
+                        ? 'relative w-[90px] translate-y-4 -rotate-3 shadow-2xl rounded-[12px] overflow-hidden opacity-80 group-hover:opacity-100 group-hover:-rotate-2 group-hover:translate-y-2 transition-all duration-500'
+                        : 'relative w-[90px] translate-y-4 rotate-3 shadow-2xl rounded-[12px] overflow-hidden opacity-80 group-hover:opacity-100 group-hover:rotate-2 group-hover:translate-y-2 transition-all duration-500'
+                  }
+                >
+                  <Image src={src} alt={`${project.title} 화면 ${role === 'main' ? '(대표)' : role === 'left' ? '(왼쪽)' : '(오른쪽)'}`} width={100} height={217} className="w-full aspect-[100/217] object-cover object-top" unoptimized priority={idx === 0 && role === 'main'} />
+                </div>
+              ))}
             </div>
 
             {project.appStoreLink && (
