@@ -85,7 +85,8 @@ const projects = [
     appStoreLink: null,
     liveLink: "https://zzikgoga.getcodeforge.dev",
     icon: null,
-    screenshots: ["/projects/zzikgoga-m.png"],
+    screenshots: ["/projects/zzikgoga-d.png"],
+    screenshotKind: "desktop" as const,
   },
   {
     symbol: "KUMISHIP",
@@ -111,7 +112,8 @@ const projects = [
     appStoreLink: null,
     liveLink: "https://kumiship.com",
     icon: null,
-    screenshots: ["/projects/kumiship-m.png"],
+    screenshots: ["/projects/kumiship-d.png"],
+    screenshotKind: "desktop" as const,
   },
   {
     symbol: "ROJIROJI",
@@ -134,7 +136,8 @@ const projects = [
     appStoreLink: null,
     liveLink: "https://rojijapan.com",
     icon: null,
-    screenshots: ["/projects/rojiroji-m.png"],
+    screenshots: ["/projects/rojiroji-d.png"],
+    screenshotKind: "desktop" as const,
   },
   {
     symbol: "NEWSODDS",
@@ -157,7 +160,8 @@ const projects = [
     appStoreLink: null,
     liveLink: "https://newsodds.kr",
     icon: null,
-    screenshots: ["/projects/newsodds-m.png"],
+    screenshots: ["/projects/newsodds-d.png"],
+    screenshotKind: "desktop" as const,
   },
   {
     symbol: "PROTOMO",
@@ -180,7 +184,8 @@ const projects = [
     link: null,
     appStoreLink: null,
     icon: null,
-    screenshots: ["/projects/protomo-m.png"],
+    screenshots: ["/projects/protomo-d.png"],
+    screenshotKind: "desktop" as const,
   },
   {
     symbol: "OKXBOT",
@@ -204,7 +209,8 @@ const projects = [
     link: null,
     appStoreLink: null,
     icon: null,
-    screenshots: ["/projects/okx-diagram.png"],
+    screenshots: ["/projects/okx-d.png"],
+    screenshotKind: "desktop" as const,
   },
   {
     symbol: "CSLUGG",
@@ -278,6 +284,8 @@ interface Project {
   liveLink?: string | null;
   icon: string | null;
   screenshots: string[] | null;
+  /** 웹 서비스는 데스크탑 화면 1장을 브라우저 창 모양으로 보여준다. 기본은 휴대폰 화면. */
+  screenshotKind?: 'phone' | 'desktop';
 }
 
 /** 화면 1~3장을 가운데(main)·좌·우 순서로 배치한다. 3장이면 [1]·[0]·[2] 순서. */
@@ -351,22 +359,35 @@ const ProjectCard = ({ project, idx }: { project: Project; idx: number }) => {
               </div>
             )}
 
-            <div className="relative flex items-end justify-center gap-3 h-full pt-4 pb-0 z-10">
-              {phoneOrder(project.screenshots).map(({ src, role }) => (
-                <div
-                  key={`${role}-${src}`}
-                  className={
-                    role === 'main'
-                      ? 'relative w-[100px] shadow-[0_20px_50px_rgba(0,208,132,0.2)] rounded-[12px] overflow-hidden group-hover:-translate-y-1 transition-all duration-500 z-10'
-                      : role === 'left'
-                        ? 'relative w-[90px] translate-y-4 -rotate-3 shadow-2xl rounded-[12px] overflow-hidden opacity-80 group-hover:opacity-100 group-hover:-rotate-2 group-hover:translate-y-2 transition-all duration-500'
-                        : 'relative w-[90px] translate-y-4 rotate-3 shadow-2xl rounded-[12px] overflow-hidden opacity-80 group-hover:opacity-100 group-hover:rotate-2 group-hover:translate-y-2 transition-all duration-500'
-                  }
-                >
-                  <Image src={src} alt={`${project.title} 화면 ${role === 'main' ? '(대표)' : role === 'left' ? '(왼쪽)' : '(오른쪽)'}`} width={100} height={217} className="w-full aspect-[100/217] object-cover object-top" unoptimized priority={idx === 0 && role === 'main'} />
+            {project.screenshotKind === 'desktop' ? (
+              <div className="relative flex items-end justify-center h-full pt-6 pb-0 z-10">
+                <div className="relative w-[290px] md:w-[330px] rounded-t-lg overflow-hidden shadow-[0_20px_50px_rgba(0,208,132,0.2)] border border-white/15 border-b-0 group-hover:-translate-y-1 transition-all duration-500">
+                  <div className="flex items-center gap-1 px-2 h-4" style={{ background: 'rgba(255,255,255,0.12)' }}>
+                    <span className="w-1.5 h-1.5 rounded-full bg-white/40" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-white/40" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-white/40" />
+                  </div>
+                  <Image src={project.screenshots[0]} alt={`${project.title} 데스크탑 화면`} width={1440} height={900} className="w-full aspect-[1440/900] object-cover object-top" unoptimized priority={idx === 0} />
                 </div>
-              ))}
-            </div>
+              </div>
+            ) : (
+              <div className="relative flex items-end justify-center gap-3 h-full pt-4 pb-0 z-10">
+                {phoneOrder(project.screenshots).map(({ src, role }) => (
+                  <div
+                    key={`${role}-${src}`}
+                    className={
+                      role === 'main'
+                        ? 'relative w-[100px] shadow-[0_20px_50px_rgba(0,208,132,0.2)] rounded-[12px] overflow-hidden group-hover:-translate-y-1 transition-all duration-500 z-10'
+                        : role === 'left'
+                          ? 'relative w-[90px] translate-y-4 -rotate-3 shadow-2xl rounded-[12px] overflow-hidden opacity-80 group-hover:opacity-100 group-hover:-rotate-2 group-hover:translate-y-2 transition-all duration-500'
+                          : 'relative w-[90px] translate-y-4 rotate-3 shadow-2xl rounded-[12px] overflow-hidden opacity-80 group-hover:opacity-100 group-hover:rotate-2 group-hover:translate-y-2 transition-all duration-500'
+                    }
+                  >
+                    <Image src={src} alt={`${project.title} 화면 ${role === 'main' ? '(대표)' : role === 'left' ? '(왼쪽)' : '(오른쪽)'}`} width={100} height={217} className="w-full aspect-[100/217] object-cover object-top" unoptimized priority={idx === 0 && role === 'main'} />
+                  </div>
+                ))}
+              </div>
+            )}
 
             {project.appStoreLink && (
               <a
