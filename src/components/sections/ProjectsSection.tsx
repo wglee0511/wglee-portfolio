@@ -33,7 +33,7 @@ const projects = [
     link: null,
     appStoreLink: null,
     icon: null,
-    screenshots: ["/projects/stepdose-1.png"],
+    screenshots: ["/projects/stepdose-m1.png", "/projects/stepdose-m2.png", "/projects/stepdose-m3.png"],
   },
   {
     symbol: "SPOTSTAP",
@@ -60,7 +60,7 @@ const projects = [
     link: null,
     appStoreLink: null,
     icon: null,
-    screenshots: ["/projects/spot-1.png"],
+    screenshots: ["/projects/spot-m1.png", "/projects/spot-m2.png", "/projects/spot-m3.png"],
   },
   {
     symbol: "ZZIKGOGA",
