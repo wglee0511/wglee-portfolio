@@ -50,6 +50,7 @@
 | **[27_wrtn_review.md](./27_wrtn_review.md)** | **🔴 뤼튼 1차 면접 복기 — 실제 질문 26개 · 이력서와 어긋난 답(Skia·OTA) · RN 내부 개념 정리** | — |
 | **[28_merakiplace_interview.md](./28_merakiplace_interview.md)** | **🎯 메라키플레이스(나만의닥터) Product Engineer(FE) — 1차 면접 대비(CTO 대면) — 제출용 이력서(PDF) 기반 기술 선택 꼬리 질문(왜 · 대안 · 어려움) 21개** | — |
 | **[29_plingcast_review.md](./29_plingcast_review.md)** | **🔴 플링캐스트 1차 면접 복기 — Android(RN) · AI 캐릭터 채팅 앱 · 실제 질문 24개 · 보안·OTA·성능 숫자에서 막힌 답과 다시 쓴 답변** | — |
+| **[30_core_questions.md](./30_core_questions.md)** | **⭐ 핵심 질문 18선 — 5곳 실제 면접(CJ · 와이케이 · 큐피스트 · 뤼튼 · 플링캐스트)에서 반복된 질문과 짧은 답변 · 나온 횟수표 · 공통 원칙 4개** | — |
 
 ### 기술 면접 — 스택별
 
