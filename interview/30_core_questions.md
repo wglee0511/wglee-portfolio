@@ -314,10 +314,12 @@ Xcode Organizer 실사용자 P95 → 메모리가 큰 배포를 찾음
 **→ 웹뷰 화면 하나가 웹을 감싸고, 웹과 앱이 세 가지 방법으로 주고받는 구조입니다.** `📁 내 경험`
 
 ```
-웹 → 앱 명령 : payhere://refund?pid=… 로 이동 요청 → 앱이 가로채 이동은 막고 함수 실행
+웹 → 앱 명령 : URL 스킴 인터셉트 — payhere://refund?pid=… 로 이동 요청 → 앱이 가로채 이동은 막고 함수 실행
 웹 → 앱 데이터 : postMessage → 앱이 받아 처리 (주문 상품, 영수증 출력)
 앱 → 웹 알림 : injectJavaScript로 웹 함수 호출 (환불 뒤 화면 갱신 등) · postMessage로 상태 전달
 ```
+
+**→ 명령 방식의 이름은 "커스텀 URL 스킴 인터셉트"입니다.** 메시지를 보내는 `postMessage`와 달리, 이동 요청 자체를 신호로 쓰고 `onShouldStartLoadWithRequest`에서 가로챕니다. `🌐`
 
 **→ 시작할 때 로그인 토큰과 매장 정보를 웹의 localStorage에 미리 넣어 줍니다.**
 
