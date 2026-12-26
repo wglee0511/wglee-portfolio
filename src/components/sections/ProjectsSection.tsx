@@ -100,7 +100,7 @@ const projects = [
     price: "₩ 9,900",
     change: "+36.8%",
     up: true,
-    description: "일본·한국 인디 메이커가 팀원을 모집하고 서비스를 등록해 랭킹에 오르는 플랫폼. 사용자 서버·운영자 서버·사용자 웹·운영자 웹 4개 저장소 중 서버 쪽을 주로 맡았습니다(커밋 기준 운영자 서버 93/95건, 사용자 서버 127/178건).",
+    description: "일본·한국 인디 메이커가 팀원을 모집하고 서비스를 등록해 랭킹에 오르는 플랫폼. 사용자 서버·운영자 서버·사용자 웹·운영자 웹 4개 저장소 중 서버 쪽을 주로 맡았습니다(커밋 기준 운영자 서버 93/95건, 사용자 서버 127/178건). 현재 서비스는 내려 둔 상태라 링크를 걸지 않았습니다(코드와 화면으로 설명).",
     highlights: [
       "앱 소셜 로그인 보안 — 딥링크를 가로챈 코드만으로는 로그인할 수 없도록 PKCE 방식의 일회용 코드를 쓰고, 코드는 DB에 해시로만 저장, 실패 이유는 알려 주지 않음",
       "동시 요청 처리 — 모집 마감·탈퇴처럼 같은 데이터를 동시에 바꾸는 곳에 락을 걸고 락 순서를 규칙으로 고정, 주기 작업은 락 충돌일 때만 최대 3번 재시도",
@@ -113,7 +113,6 @@ const projects = [
     tech: ["Kotlin", "Spring Boot 3.5", "MySQL", "Flyway", "Testcontainers", "Next.js 16", "React 19", "TanStack Query", "Cloudflare"],
     link: null,
     appStoreLink: null,
-    liveLink: "https://kumiship.com",
     icon: null,
     screenshots: ["/projects/kumiship-d.png"],
     screenshotKind: "desktop" as const,
@@ -127,7 +126,7 @@ const projects = [
     price: "₩ 7,300",
     change: "+19.6%",
     up: true,
-    description: "일본 식당을 지도와 카테고리로 찾고 방문 후 리뷰를 남기는 서비스. 앱·웹·서버·운영 콘솔로 이뤄져 있고, 로그인·API 기본 구조·서버 핵심 기능은 동료가 만들었습니다. 커밋 기준 앱 27/105건, 웹 11/187건, 서버 7/142건, 운영 콘솔 3건을 작성했습니다.",
+    description: "일본 식당을 지도와 카테고리로 찾고 방문 후 리뷰를 남기는 서비스. 앱·웹·서버·운영 콘솔로 이뤄져 있고, 로그인·API 기본 구조·서버 핵심 기능은 동료가 만들었습니다. 커밋 기준 앱 27/105건, 웹 11/187건, 서버 7/142건, 운영 콘솔 3건을 작성했습니다. 현재 웹 사이트에 접속되지 않아 링크를 걸지 않았습니다(앱·서버 코드와 화면으로 설명).",
     highlights: [
       "지도 점 표시(앱) — 가게가 많으면 점으로 가득 차므로 일부만 보여 주되 가게 ID로 정한 규칙을 써서 다시 불러와도 같은 점이 표시, 이름이 겹치면 순위가 낮은 가게의 이름만 숨김",
       "앱 업데이트 배포 — 스토어 심사 없이 업데이트할 때 개발용 서버 주소가 섞이는 문제를 스크립트로 차단, Xcode 새 버전에서 빌드가 깨지는 문제를 패치 스크립트로 해결",
@@ -137,7 +136,6 @@ const projects = [
     tech: ["Expo SDK 57", "React Native 0.86", "MapLibre", "EAS", "Next.js 16", "Spring Boot 4.1", "Java 21", "MySQL"],
     link: null,
     appStoreLink: null,
-    liveLink: "https://rojijapan.com",
     icon: null,
     screenshots: ["/projects/rojiroji-d.png"],
     screenshotKind: "desktop" as const,
@@ -151,7 +149,7 @@ const projects = [
     price: "₩ 6,700",
     change: "+14.3%",
     up: true,
-    description: "\"시민이 쓰고, 함께 검증하고, 확률로 읽는 뉴스\" — 이슈마다 YES·NO로 답하고 맞힌 만큼 순위가 쌓이는 한국·일본 뉴스 서비스. 프론트(React)·서버(Spring Boot)·운영자 콘솔·기사 생성기(Python)로 이뤄진 팀 프로젝트이고, 제 커밋은 프론트 4건·서버 2건으로 작은 부분만 맡았습니다.",
+    description: "\"시민이 쓰고, 함께 검증하고, 확률로 읽는 뉴스\" — 이슈마다 YES·NO로 답하고 맞힌 만큼 순위가 쌓이는 한국·일본 뉴스 서비스. 프론트(React)·서버(Spring Boot)·운영자 콘솔·기사 생성기(Python)로 이뤄진 팀 프로젝트이고, 제 커밋은 프론트 4건·서버 2건으로 작은 부분만 맡았습니다. 현재 서비스는 내려 둔 상태라 링크를 걸지 않았습니다(코드와 화면으로 설명).",
     highlights: [
       "프론트는 React 19 + Vite + TanStack Query, 한국어·일본어 문구를 react-i18next로 관리하고 키 누락을 테스트가 검사",
       "main 푸시 → GitHub Actions → S3 + CloudFront 자동 배포",
@@ -161,7 +159,6 @@ const projects = [
     tech: ["React 19", "Vite", "TanStack Query", "react-i18next", "Spring Boot", "Python", "S3", "CloudFront"],
     link: null,
     appStoreLink: null,
-    liveLink: "https://newsodds.kr",
     icon: null,
     screenshots: ["/projects/newsodds-d.png"],
     screenshotKind: "desktop" as const,
@@ -539,6 +536,7 @@ const ProjectsSection = () => {
             Featured <span className="text-gradient">Projects</span>
           </h2>
           <p className="text-lg" style={{ color: 'var(--text-secondary)' }}>아이디어를 현실로 구현한 주요 프로젝트들입니다.</p>
+          <p className="mt-3 text-xs" style={{ color: 'var(--text-muted)' }}>※ 카드의 가격·등락률과 &quot;Strong Buy&quot; 같은 등급은 포트폴리오 컨셉용 연출이며 실제 지표가 아닙니다. 실제 성과 수치는 각 설명 안의 숫자(P50/P95 등)입니다.</p>
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-8">

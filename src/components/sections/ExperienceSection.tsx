@@ -81,7 +81,8 @@ const ExperienceSection = () => {
             "Reanimated SharedValue 정리 누락으로 발생하던 네이티브 힙 누수를 추적해 OutOfMemoryError 크래시 해결",
             "공용 cleanup 훅 설계 — 언마운트 시 cancelAnimation 일괄 호출, isMounted 플래그로 언마운트 후 worklet 콜백 실행 차단. 화면마다 개별 정리하던 구조를 훅 하나로 통일",
             "온보딩 슬라이드(14개)·타이머 서클(6개)·비교 애니메이션(4개) 등 SharedValue 24개를 훅에 등록",
-            "Android Native Heap 계측으로 개선 전후 직접 측정",
+            "Xcode Organizer 실사용자 지표(iOS) 기준 Peak Memory(P95): 958.5MB → 297.4MB (-69%)",
+            "Android는 Native Heap을 따로 계측해 개선 전후 직접 측정 (iOS 지표와 별개의 측정)",
             "Total Allocations: 101.9MB → 31.2MB (-69%)",
             "Remaining Size: 31.2MB → 11.0MB (-65%)",
           ]
@@ -99,6 +100,7 @@ const ExperienceSection = () => {
             "시작 단계별 구간을 마커로 계측하는 스크립트 작성 — 워밍업 제외 후 n=10 중앙값·p95로 개선 전후 비교",
             "내비게이션 화면 62개를 React.lazy로 전환해 콜드 스타트 JS 평가 대상에서 제외, Debug 빌드 기준 Splash 초기화 (-24.4%) · JS 총 로딩 (-21.8%) 확인",
             "프로덕션 시작 단계별 duration을 Amplitude로 전송하는 telemetry 구축",
+            "Xcode Organizer 실사용자 지표(iOS) 기준 Launch Time(P50): 540ms → 400ms (-26%) — 시작 단계 정리는 팀 작업이고, 위 측정 체계와 원인 추적은 본인 작업",
             "프로덕션 지표 확인 후 지연 로딩을 최종 제거 — Suspense·스켈레톤의 화면 전환 비용이 시작 시간 이득보다 크다고 판단. 측정 체계와 telemetry는 유지",
           ]
         },

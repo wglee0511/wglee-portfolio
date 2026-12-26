@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /interview
 Disallow: /documents
+Disallow: /documents2
 
 Sitemap: https://wglee.getcodeforge.dev/sitemap.xml

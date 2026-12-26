@@ -170,7 +170,8 @@ const HeroSection = () => {
           style={{ color: 'var(--text-secondary)' }}
         >
           앱과 웹을 넘나들며 실제 사용자에게 닿는 제품을 만드는 프론트엔드 개발자입니다. <br className="hidden sm:block"/>
-          글로벌 500만 사용자 서비스에서 네이티브 힙 사용량을 <span className="font-ticker font-bold" style={{ color: 'var(--up-color)' }}>-69%</span> 줄이고 콜드 스타트를 <span className="font-ticker font-bold" style={{ color: 'var(--up-color)' }}>-20%</span> 이상 단축했습니다.
+          글로벌 500만 사용자 서비스에서 Peak Memory(P95)를 <span className="font-ticker font-bold" style={{ color: 'var(--up-color)' }}>-69%</span> 줄이고 앱 시작 시간(P50)을 <span className="font-ticker font-bold" style={{ color: 'var(--up-color)' }}>-26%</span> 단축했습니다. <span className="text-xs">(Xcode Organizer 실사용자 지표)</span>
+          <span className="block mt-3 text-xs" style={{ color: 'var(--text-muted)' }}>※ 주가·등락률·투자 의견(Strong Buy 등)은 포트폴리오 컨셉용 연출이며 실제 지표가 아닙니다.</span>
         </motion.p>
 
         {/* CTA */}
