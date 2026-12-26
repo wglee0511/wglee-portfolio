@@ -52,6 +52,7 @@
 | **[29_plingcast_review.md](./29_plingcast_review.md)** | **🔴 플링캐스트 1차 면접 복기 — Android(RN) · AI 캐릭터 채팅 앱 · 실제 질문 24개 · 보안·OTA·성능 숫자에서 막힌 답과 다시 쓴 답변** | — |
 | **[30_core_questions.md](./30_core_questions.md)** | **⭐ 핵심 질문 18선 — 5곳 실제 면접(CJ · 와이케이 · 큐피스트 · 뤼튼 · 플링캐스트)에서 반복된 질문과 짧은 답변 · 나온 횟수표 · 공통 원칙 4개** | — |
 | **[31_fullstack_infra_sql_security.md](./31_fullstack_infra_sql_security.md)** | **🧱 풀스택 면접 — 인프라 · SQL · 보안 질문 20개와 내 프로젝트(쿠미쉽 · 프로토모 · 스팟 스테이플러)로 하는 답 · 한 장 구성도 · 스스로 짚은 한계** | — |
+| **[32_resume_overall_qa.md](./32_resume_overall_qa.md)** | **📄 이력서 종합 면접 — 현재 이력서(경력 3곳 · 프로젝트 6개) 기준 예상 질문 26개와 짧은 답 · 이력서와 맞대면 걸리는 곳 7개(로지로지 소개 문장 오기 포함)** | — |
 
 ### 기술 면접 — 스택별
 
