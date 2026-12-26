@@ -51,6 +51,7 @@
 | **[28_merakiplace_interview.md](./28_merakiplace_interview.md)** | **🎯 메라키플레이스(나만의닥터) Product Engineer(FE) — 1차 면접 대비(CTO 대면) — 제출용 이력서(PDF) 기반 기술 선택 꼬리 질문(왜 · 대안 · 어려움) 21개** | — |
 | **[29_plingcast_review.md](./29_plingcast_review.md)** | **🔴 플링캐스트 1차 면접 복기 — Android(RN) · AI 캐릭터 채팅 앱 · 실제 질문 24개 · 보안·OTA·성능 숫자에서 막힌 답과 다시 쓴 답변** | — |
 | **[30_core_questions.md](./30_core_questions.md)** | **⭐ 핵심 질문 18선 — 5곳 실제 면접(CJ · 와이케이 · 큐피스트 · 뤼튼 · 플링캐스트)에서 반복된 질문과 짧은 답변 · 나온 횟수표 · 공통 원칙 4개** | — |
+| **[31_fullstack_infra_sql_security.md](./31_fullstack_infra_sql_security.md)** | **🧱 풀스택 면접 — 인프라 · SQL · 보안 질문 20개와 내 프로젝트(쿠미쉽 · 프로토모 · 스팟 스테이플러)로 하는 답 · 한 장 구성도 · 스스로 짚은 한계** | — |
 
 ### 기술 면접 — 스택별
 
