@@ -971,7 +971,7 @@
   "id": "p61344925",
   "companyKey": "c1b73177b",
   "company": "대상정보기술",
-  "position": "서비스 세이지팀 모바일 시스템 운영 유지보수 (React Native)",
+  "position": "서비스 세이지팀 모바일 시스템 운영 유지보수 (경력)",
   "region": "서울 광진구",
   "career": "경력",
   "deadline": "~ 12/31(목)",
@@ -5202,7 +5202,32 @@
    {
     "site": "원티드",
     "url": "https://www.wanted.co.kr/wd/404662"
-   },
+   }
+  ],
+  "companyInfo": {
+   "industry": "IT, 컨텐츠",
+   "address": "서울 용산구 한남동 737-23, 2층 202호"
+  },
+  "infoSources": [
+   {
+    "label": "원티드 공고(업종·주소)",
+    "url": "https://www.wanted.co.kr/wd/404662"
+   }
+  ],
+  "rn": false,
+  "maybeSame": true,
+  "checkedAt": "2026-12-28"
+ },
+ {
+  "id": "p85a4bdce",
+  "companyKey": "c421f9d26",
+  "company": "유브라더스",
+  "position": "같은 사명을 이루어 나갈 풀스택 개발자님을 찾습니다.",
+  "region": "서울 용산구",
+  "career": "경력 3년 이상",
+  "deadline": "상시채용",
+  "role": "fullstack",
+  "sources": [
    {
     "site": "잡코리아",
     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50508270"
@@ -5216,14 +5241,10 @@
    {
     "label": "원티드 공고(업종·주소)",
     "url": "https://www.wanted.co.kr/wd/404662"
-   },
-   {
-    "label": "잡코리아 공고(주소)",
-    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50508270"
    }
   ],
   "rn": false,
-  "maybeSame": false,
+  "maybeSame": true,
   "checkedAt": "2026-12-28"
  },
  {
@@ -5847,7 +5868,7 @@
   "company": "하우드시스템",
   "position": "(주)하우드시스템 가구 인테리어 플랫폼 개발자 경력 채용",
   "region": "서울 강서구",
-  "career": "경력",
+  "career": "경력 3년 이상",
   "deadline": "~ 01/15(금)",
   "role": "fullstack",
   "sources": [
