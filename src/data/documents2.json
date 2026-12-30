@@ -11,7 +11,7 @@
     "companyInfo": {},
     "rn": false,
     "maybeSame": false,
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-30",
     "fit": true,
     "position": "프론트엔드 개발자(시니어)",
     "sources": [
@@ -34,7 +34,7 @@
     "company": "현대자동차",
     "kospiRank": 9,
     "position": "[AVP] 모빌리티 서비스 Frontend Engineer",
-    "region": "확인 안 됨(서초 본사로 추정되나 본문 미확인)",
+    "region": "서울 서초구",
     "career": "경력 8년 이상",
     "deadline": "2026-12-31",
     "role": "fe",
@@ -57,9 +57,9 @@
     ],
     "rn": false,
     "maybeSame": false,
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-30",
     "fit": false,
-    "note": "경력 범위 밖(지원자격: 8년 이상 Frontend 개발)."
+    "note": "경력 범위 밖(지원자격: 8년 이상 Frontend 개발). 원티드 마감은 12/31, 현대차 채용 사이트는 \"채용시까지\"로 표시."
   },
   {
     "id": "d2-skinc-mis",
@@ -86,7 +86,7 @@
     ],
     "rn": false,
     "maybeSame": false,
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-30",
     "fit": true,
     "note": "자격요건에 프론트엔드/백엔드 4년 이상·React·Java 명시. 업무는 MIS 시스템 운영 중심이라 프론트 비중은 낮음."
   },
@@ -115,7 +115,7 @@
     ],
     "rn": false,
     "maybeSame": false,
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-30",
     "fit": true,
     "note": "CJ그룹 계열. 코스피 순위 없음. 공정위 20대 그룹(블로그 순위표 기준) 계열사. 경력 5년 이상이라 4~5년 확장 기준으로는 범위 안. 원티드 API로 접수 중·React 확인."
   },
@@ -144,7 +144,7 @@
     ],
     "rn": false,
     "maybeSame": false,
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-30",
     "fit": true,
     "note": "CJ그룹 계열. 코스피 순위 없음. 공정위 20대 그룹(블로그 순위표 기준) 계열사. 경력 5년 이상이라 4~5년 확장 기준으로는 범위 안. 원티드 API로 접수 중·React 확인."
   },
@@ -173,7 +173,7 @@
     ],
     "rn": false,
     "maybeSame": false,
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-30",
     "fit": true,
     "note": "CJ그룹 계열. 코스피 순위 없음. 공정위 20대 그룹(블로그 순위표 기준) 계열사. 경력 5년 이상이라 4~5년 확장 기준으로는 범위 안. 원티드 API로 접수 중·React 확인."
   },
@@ -202,8 +202,128 @@
     ],
     "rn": true,
     "maybeSame": false,
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-30",
     "fit": true,
     "note": "CJ그룹 계열. 코스피 순위 없음. 공정위 20대 그룹(블로그 순위표 기준) 계열사. 경력 5년 이상이라 4~5년 확장 기준으로는 범위 안. 원티드 API로 접수 중·React 확인."
+  },
+  {
+    "id": "d2-skax-app",
+    "companyKey": "skinc",
+    "company": "SK주식회사 (AX)",
+    "kospiRank": 15,
+    "position": "Application 구축/운영 전문가 영입 (계약직)",
+    "region": "서울 종로구",
+    "career": "경력 5년 이상",
+    "deadline": "2027-01-28",
+    "role": "fullstack",
+    "sources": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50526513"
+      }
+    ],
+    "companyInfo": {},
+    "infoSources": [
+      {
+        "label": "잡코리아 공고",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50526513"
+      }
+    ],
+    "rn": false,
+    "maybeSame": false,
+    "checkedAt": "2026-12-30",
+    "fit": true,
+    "note": "계약직. Java/Spring Boot/React 기반 애플리케이션 구축·운영이며 백엔드 중심(자격요건은 Java·Spring Boot 5년 이상)."
+  },
+  {
+    "id": "d2-shinsegaeinc-web",
+    "companyKey": "shinsegaeinc",
+    "company": "신세계I&C",
+    "kospiRank": 999,
+    "position": "SW엔지니어링(WEB/APP 개발/운영) 직무 인재모집",
+    "region": "서울 강남구",
+    "career": "경력 3~8년",
+    "deadline": "2026-12-31",
+    "role": "fe",
+    "sources": [
+      {
+        "site": "잡코리아",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50088123"
+      }
+    ],
+    "companyInfo": {},
+    "infoSources": [
+      {
+        "label": "잡코리아 공고",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50088123"
+      }
+    ],
+    "rn": false,
+    "maybeSame": false,
+    "checkedAt": "2026-12-30",
+    "fit": true,
+    "note": "신세계그룹 계열. 코스피 순위는 확인 안 됨. Vue.js 또는 React 경험과 TypeScript 웹 개발 요구(우대는 Vue 3). 12/31 오전 10시경 마감."
+  },
+  {
+    "id": "d2-gmarket-fullstack",
+    "companyKey": "gmarket",
+    "company": "지마켓",
+    "kospiRank": 999,
+    "position": "풀스택 엔지니어",
+    "region": "서울 성동구",
+    "career": "경력 1~7년",
+    "deadline": "2027-01-13",
+    "role": "fullstack",
+    "sources": [
+      {
+        "site": "원티드",
+        "url": "https://www.wanted.co.kr/wd/405590"
+      },
+      {
+        "site": "리멤버",
+        "url": "https://career.rememberapp.co.kr/job/posting/363671"
+      }
+    ],
+    "companyInfo": {},
+    "infoSources": [
+      {
+        "label": "원티드 공고",
+        "url": "https://www.wanted.co.kr/wd/405590"
+      }
+    ],
+    "rn": false,
+    "maybeSame": false,
+    "checkedAt": "2026-12-30",
+    "fit": true,
+    "note": "신세계그룹 관련사(코스피 상장사 아님, 현재 지분 구조는 확인 안 됨). React/Next.js 화면과 Kotlin·Spring Boot API를 함께 개발."
+  },
+  {
+    "id": "d2-meritz-mts",
+    "companyKey": "meritzsec",
+    "company": "메리츠증권",
+    "kospiRank": 999,
+    "position": "IT부문 - MTS/WTS 개발",
+    "region": "서울 영등포구",
+    "career": "경력 3년 이상",
+    "deadline": "2026-12-31",
+    "role": "fullstack",
+    "sources": [
+      {
+        "site": "사람인",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675387"
+      }
+    ],
+    "companyInfo": {},
+    "infoSources": [
+      {
+        "label": "사람인 공고",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675387"
+      }
+    ],
+    "rn": false,
+    "maybeSame": false,
+    "checkedAt": "2026-12-30",
+    "fit": true,
+    "note": "계약직. WTS는 React+TypeScript, MTS는 Android/iOS 네이티브 3년 이상 경험을 요구. 코스피 순위는 확인 안 됨(계열사라 999)."
   }
 ]
